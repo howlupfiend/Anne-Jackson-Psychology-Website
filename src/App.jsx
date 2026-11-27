@@ -49,13 +49,13 @@ const PAGE_TO_HASH = {
 const PAGE_SEO = {
   'Home': {
     title: 'Anne Jackson Psychotherapy | BABCP-Accredited CBT Therapist',
-    description: 'Anne Jackson (Anne TH Jackson) - Compassionate, evidence-based online Cognitive Behavioural Therapy (CBT) and eating disorder specialist based in Kent, UK.',
-    keywords: 'Anne Jackson, Anne Jackson psychotherapy, Cognitive Behavioural Psychotherapist, Specialist CBT Therapist, eating disorders, disordered eating, BABCP Eating Disorders Specialist Interest Group, UCL CBT supervision, online CBT therapist Kent UK',
+    description: 'Anne Jackson (Anne TH Jackson) - Compassionate, evidence-based in-person and online Cognitive Behavioural Therapy (CBT) and eating disorder specialist based in Sevenoaks, UK.',
+    keywords: 'Anne Jackson, Anne Jackson psychotherapy, Cognitive Behavioural Psychotherapist, Specialist CBT Therapist, eating disorders, disordered eating, BABCP Eating Disorders Specialist Interest Group, UCL CBT supervision, CBT therapist Sevenoaks, psychotherapy Sevenoaks, online CBT therapist UK',
   },
   'About Anne': {
     title: 'About Anne Jackson | BABCP-Accredited CBT & Eating Disorder Specialist',
-    description: 'Anne Jackson: BABCP-accredited Cognitive Behavioural Psychotherapist & specialist CBT therapist for adult eating disorders & disordered eating. BABCP Eating Disorders SIG Secretary; UCL supervision trained.',
-    keywords: 'Anne Jackson, Cognitive Behavioural Psychotherapist, Specialist CBT Therapist eating disorders, disordered eating, Secretary Eating Disorders Specialist Interest Group BABCP, CBT Supervision for Eating Disorders UCL, UCL CBT supervision, adult eating disorders, BABCP accredited psychotherapist Kent',
+    description: 'Anne Jackson: BABCP-accredited CBT Psychotherapist & eating disorder specialist in Sevenoaks & online. BABCP Eating Disorders SIG Secretary; UCL CBT supervision trained.',
+    keywords: 'Anne Jackson, Cognitive Behavioural Psychotherapist, Specialist CBT Therapist eating disorders, disordered eating, Secretary Eating Disorders Specialist Interest Group BABCP, CBT Supervision for Eating Disorders UCL, UCL CBT supervision, adult eating disorders, BABCP accredited psychotherapist Sevenoaks, CBT therapist Sevenoaks',
   },
   'Therapies': {
     title: 'CBT & Eating Disorder Therapies | Anne TH Jackson Psychotherapy',
@@ -63,7 +63,7 @@ const PAGE_SEO = {
   },
   'Fees': {
     title: 'Session Fees & Concessionary Rates | Anne TH Jackson Psychotherapy',
-    description: 'Transparent therapy session fees: £40 initial consultation, £80 standard session, £420 6-session block, concessionary rates, and insurance options. Online CBT therapy across the UK.',
+    description: 'Transparent therapy session fees: £40 initial consultation; Online CBT £75/session (£390 block of 6); In-person Sevenoaks £85/session (£450 block of 6). Concessions & insurance available.',
   },
   'FAQs': {
     title: 'Frequently Asked Questions | Anne TH Jackson Psychotherapy',

@@ -1,4 +1,4 @@
-import { useState, useRef } from 'react';
+﻿import { useState, useRef } from 'react';
 import { AlertCircle, Quote, Star, ChevronDown, ChevronUp, ChevronLeft, ChevronRight, ExternalLink } from 'lucide-react';
 import bluebellPhoto from '../assets/bluebell.jpg';
 import homephoto from '../assets/bluebell-field.jpeg'; // Ensure this matches your filename
@@ -105,7 +105,7 @@ export default function Home({ navigate }) {
             </h1>
 
             <p className="text-lg text-stone-800 font-medium mb-8 leading-relaxed max-w-lg">
-              Specialist Cognitive Behavioural Therapy (CBT) for adults, with particular expertise in eating disorders.
+              Specialist Cognitive Behavioural Therapy (CBT) for adults, with particular expertise in eating disorders and disordered eating.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
@@ -276,7 +276,7 @@ export default function Home({ navigate }) {
                     Client Experiences &amp; Reviews
                   </h3>
                   <p className="text-sm text-stone-500 mt-1">
-                    Real reflections shared by clients and families supported by Anne.
+                    Recent reflections shared by clients and families supported by Anne.
                   </p>
                 </div>
 
@@ -295,29 +295,29 @@ export default function Home({ navigate }) {
 
                   {reviewPages.length > 1 && (
                     <div className="flex items-center gap-2.5">
-                    <button
-                      type="button"
-                      onClick={handlePrevReviewPage}
-                      disabled={currentReviewPage === 0}
-                      className="w-10 h-10 rounded-full border border-stone-200 bg-white flex items-center justify-center text-stone-600 hover:text-emerald-700 hover:border-emerald-300 disabled:opacity-30 disabled:cursor-not-allowed transition-all shadow-2xs cursor-pointer"
-                      aria-label="Previous reviews page"
-                    >
-                      <ChevronLeft className="w-5 h-5" />
-                    </button>
+                      <button
+                        type="button"
+                        onClick={handlePrevReviewPage}
+                        disabled={currentReviewPage === 0}
+                        className="w-10 h-10 rounded-full border border-stone-200 bg-white flex items-center justify-center text-stone-600 hover:text-emerald-700 hover:border-emerald-300 disabled:opacity-30 disabled:cursor-not-allowed transition-all shadow-2xs cursor-pointer"
+                        aria-label="Previous reviews page"
+                      >
+                        <ChevronLeft className="w-5 h-5" />
+                      </button>
 
-                    <div className="text-xs font-semibold text-stone-500 px-1">
-                      Page {currentReviewPage + 1} of {reviewPages.length}
-                    </div>
+                      <div className="text-xs font-semibold text-stone-500 px-1">
+                        Page {currentReviewPage + 1} of {reviewPages.length}
+                      </div>
 
-                    <button
-                      type="button"
-                      onClick={handleNextReviewPage}
-                      disabled={currentReviewPage === reviewPages.length - 1}
-                      className="w-10 h-10 rounded-full border border-stone-200 bg-white flex items-center justify-center text-stone-600 hover:text-emerald-700 hover:border-emerald-300 disabled:opacity-30 disabled:cursor-not-allowed transition-all shadow-2xs cursor-pointer"
-                      aria-label="Next reviews page"
-                    >
-                      <ChevronRight className="w-5 h-5" />
-                    </button>
+                      <button
+                        type="button"
+                        onClick={handleNextReviewPage}
+                        disabled={currentReviewPage === reviewPages.length - 1}
+                        className="w-10 h-10 rounded-full border border-stone-200 bg-white flex items-center justify-center text-stone-600 hover:text-emerald-700 hover:border-emerald-300 disabled:opacity-30 disabled:cursor-not-allowed transition-all shadow-2xs cursor-pointer"
+                        aria-label="Next reviews page"
+                      >
+                        <ChevronRight className="w-5 h-5" />
+                      </button>
                     </div>
                   )}
                 </div>
@@ -333,13 +333,12 @@ export default function Home({ navigate }) {
                 {reviewPages.map((page, pageIdx) => (
                   <div
                     key={pageIdx}
-                    className={`w-full flex-shrink-0 grid gap-6 snap-start ${
-                      page.length === 2
+                    className={`w-full flex-shrink-0 grid gap-6 snap-start ${page.length === 2
                         ? 'grid-cols-1 md:grid-cols-2'
                         : page.length === 1
-                        ? 'grid-cols-1 max-w-2xl mx-auto'
-                        : 'grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5'
-                    }`}
+                          ? 'grid-cols-1 max-w-2xl mx-auto'
+                          : 'grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5'
+                      }`}
                   >
                     {page.map((review) => (
                       <div
@@ -407,11 +406,10 @@ export default function Home({ navigate }) {
                       key={i}
                       type="button"
                       onClick={() => scrollToReviewPage(i)}
-                      className={`h-2 rounded-full transition-all cursor-pointer ${
-                        currentReviewPage === i
+                      className={`h-2 rounded-full transition-all cursor-pointer ${currentReviewPage === i
                           ? 'w-7 bg-emerald-700'
                           : 'w-2 bg-stone-300 hover:bg-stone-400'
-                      }`}
+                        }`}
                       aria-label={`Go to reviews page ${i + 1}`}
                     />
                   ))}

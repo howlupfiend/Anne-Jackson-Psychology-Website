@@ -14,6 +14,11 @@ export default function About() {
       'name': 'Anne TH Jackson',
       'alternateName': ['Anne Jackson', 'Anne T.H. Jackson'],
       'jobTitle': 'Cognitive Behavioural Psychotherapist & Specialist CBT Therapist for Eating Disorders',
+      'address': {
+        '@type': 'PostalAddress',
+        'addressLocality': 'Sevenoaks',
+        'addressCountry': 'GB',
+      },
       'description': aboutData.blurb ? aboutData.blurb.join('. ') : '',
       'knowsAbout': [
         'Cognitive Behavioural Therapy (CBT)',

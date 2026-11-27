@@ -1,4 +1,4 @@
-import { ShieldCheck, HeartHandshake } from 'lucide-react';
+import { ShieldCheck, HeartHandshake, Video, MapPin } from 'lucide-react';
 import feesData from '../data/fees.json';
 
 const renderFormattedText = (text) => {
@@ -11,7 +11,7 @@ const renderFormattedText = (text) => {
 };
 
 export default function Fees({ navigate }) {
-  const { pricingTiers, paymentTerms, cancellationTerms, insurance, concessions } = feesData;
+  const { pricingSections, paymentTerms, cancellationTerms, insurance, concessions } = feesData;
 
   return (
     <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20">
@@ -26,34 +26,55 @@ export default function Fees({ navigate }) {
         </p>
       </div>
 
-      {/* Pricing Cards */}
-      <div className="grid md:grid-cols-3 gap-6 lg:gap-8 mb-8 sm:mb-10">
-        {pricingTiers.map((tier) => (
-          <div
-            key={tier.id}
-            className={`p-8 rounded-3xl shadow-sm border flex flex-col justify-between relative ${
-              tier.isHighlighted
-                ? 'bg-emerald-50 border-emerald-100'
-                : 'bg-white border-stone-100'
-            }`}
-          >
-            {tier.badge && (
-              <div className="absolute -top-3 -right-2 bg-emerald-700 text-white text-xs font-bold uppercase tracking-wider py-1 px-3 rounded-full shadow-sm">
-                {tier.badge}
+      {/* Pricing Sections */}
+      <div className="space-y-12 mb-10 sm:mb-12">
+        {pricingSections.map((section) => {
+          const SectionIcon = section.id === 'online' ? Video : MapPin;
+          return (
+            <div key={section.id}>
+              <div className="flex items-center gap-3 mb-6">
+                <div className="w-10 h-10 rounded-full bg-emerald-50 flex items-center justify-center text-emerald-700 flex-shrink-0">
+                  <SectionIcon className="w-5 h-5" />
+                </div>
+                <div>
+                  <h3 className="text-2xl font-serif text-[#242221]">{section.title}</h3>
+                  {section.subtitle && (
+                    <p className="text-sm text-stone-500">{section.subtitle}</p>
+                  )}
+                </div>
               </div>
-            )}
-            <div>
-              <h3 className="text-xl font-serif text-[#242221] mb-2">{tier.title}</h3>
-              <p className="text-stone-500 mb-6">{tier.duration}</p>
+
+              <div className="grid md:grid-cols-3 gap-6 lg:gap-8">
+                {section.tiers.map((tier) => (
+                  <div
+                    key={tier.id}
+                    className={`p-8 rounded-3xl shadow-sm border flex flex-col justify-between relative ${
+                      tier.isHighlighted
+                        ? 'bg-emerald-50 border-emerald-100'
+                        : 'bg-white border-stone-100'
+                    }`}
+                  >
+                    {tier.badge && (
+                      <div className="absolute -top-3 -right-2 bg-emerald-700 text-white text-xs font-bold uppercase tracking-wider py-1 px-3 rounded-full shadow-sm">
+                        {tier.badge}
+                      </div>
+                    )}
+                    <div>
+                      <h4 className="text-xl font-serif text-[#242221] mb-2">{tier.title}</h4>
+                      <p className="text-stone-500 mb-6">{tier.duration}</p>
+                    </div>
+                    <div>
+                      {tier.originalPrice && (
+                        <div className="text-stone-400 line-through text-lg mb-1">{tier.originalPrice}</div>
+                      )}
+                      <span className="text-4xl font-serif text-emerald-700">{tier.price}</span>
+                    </div>
+                  </div>
+                ))}
+              </div>
             </div>
-            <div>
-              {tier.originalPrice && (
-                <div className="text-stone-400 line-through text-lg mb-1">{tier.originalPrice}</div>
-              )}
-              <span className="text-4xl font-serif text-emerald-700">{tier.price}</span>
-            </div>
-          </div>
-        ))}
+          );
+        })}
       </div>
 
       {/* Policies Section */}

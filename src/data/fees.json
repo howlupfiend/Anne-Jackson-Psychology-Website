@@ -1,27 +1,64 @@
 {
-  "pricingTiers": [
+  "pricingSections": [
     {
-      "id": "initial-consultation",
-      "title": "Initial Consultation",
-      "duration": "60 minutes",
-      "price": "£40",
-      "isHighlighted": false
+      "id": "online",
+      "title": "Online",
+      "subtitle": "Secure video sessions across the UK",
+      "tiers": [
+        {
+          "id": "online-initial-consultation",
+          "title": "Initial Consultation",
+          "duration": "60 minutes",
+          "price": "£40",
+          "isHighlighted": false
+        },
+        {
+          "id": "online-standard-session",
+          "title": "Standard Session",
+          "duration": "60 minutes",
+          "price": "£75",
+          "isHighlighted": false
+        },
+        {
+          "id": "online-block-booking",
+          "title": "6 Session Block Booking",
+          "duration": "360 minutes total",
+          "price": "£390",
+          "originalPrice": "£450",
+          "badge": "Save £60",
+          "isHighlighted": true
+        }
+      ]
     },
     {
-      "id": "standard-session",
-      "title": "Standard Session",
-      "duration": "60 minutes",
-      "price": "£80",
-      "isHighlighted": false
-    },
-    {
-      "id": "block-booking",
-      "title": "6 Session Block Booking",
-      "duration": "360 minutes total",
-      "price": "£420",
-      "originalPrice": "£480",
-      "badge": "Save £60",
-      "isHighlighted": true
+      "id": "in-person",
+      "title": "In Person",
+      "subtitle": "Face-to-face sessions in Sevenoaks",
+      "tiers": [
+        {
+          "id": "in-person-initial-consultation",
+          "title": "Initial Consultation",
+          "duration": "60 minutes",
+          "price": "£40",
+          "isHighlighted": false
+        },
+        {
+          "id": "in-person-standard-session",
+          "title": "Standard Session",
+          "duration": "60 minutes",
+          "price": "£85",
+          "isHighlighted": false
+        },
+        {
+          "id": "in-person-block-booking",
+          "title": "6 Session Block Booking",
+          "duration": "360 minutes total",
+          "price": "£450",
+          "originalPrice": "£510",
+          "badge": "Save £60",
+          "isHighlighted": true
+        }
+      ]
     }
   ],
   "concessions": {
