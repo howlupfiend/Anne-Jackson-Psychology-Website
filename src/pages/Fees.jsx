@@ -11,13 +11,13 @@ const renderFormattedText = (text) => {
 };
 
 export default function Fees({ navigate }) {
-  const { pricingSections, paymentTerms, cancellationTerms, insurance, concessions } = feesData;
+  const { introCall, pricingSections, paymentTerms, cancellationTerms, insurance, concessions } = feesData;
 
   return (
     <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20">
       
       {/* Header Section */}
-      <div className="text-center max-w-3xl mx-auto mb-16">
+      <div className="text-center max-w-3xl mx-auto mb-12">
         <h2 className="text-4xl lg:text-5xl font-serif text-[#242221] mb-6">
           Session Fees
         </h2>
@@ -25,6 +25,39 @@ export default function Fees({ navigate }) {
           Transparent pricing for individual therapy sessions. I offer an initial consultation at a reduced rate so we can explore working together to ensure it is the right fit for you.
         </p>
       </div>
+
+      {/* Free Introductory Video Call Banner */}
+      {introCall && (
+        <div className="bg-emerald-50/70 border border-emerald-100 rounded-3xl p-6 sm:p-8 md:p-10 mb-12 shadow-sm">
+          <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
+            <div className="space-y-3 max-w-2xl">
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 rounded-full bg-white border border-emerald-100 flex items-center justify-center text-emerald-700 flex-shrink-0 shadow-2xs">
+                  <Video className="w-5 h-5" />
+                </div>
+                <span className="inline-block text-xs font-bold uppercase tracking-wider text-emerald-800 bg-white px-3 py-1 rounded-full border border-emerald-200/70">
+                  {introCall.badge}
+                </span>
+              </div>
+              <h3 className="text-2xl font-serif text-[#242221]">
+                {introCall.title}
+              </h3>
+              <p className="text-stone-600 leading-relaxed">
+                {introCall.description}
+              </p>
+            </div>
+            <div className="flex-shrink-0">
+              <button
+                type="button"
+                onClick={() => navigate('Contact')}
+                className="w-full md:w-auto bg-emerald-700 text-white px-7 py-3.5 rounded-full font-medium hover:bg-emerald-800 transition-colors cursor-pointer whitespace-nowrap shadow-xs"
+              >
+                {introCall.ctaLabel}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
 
       {/* Pricing Sections */}
       <div className="space-y-12 mb-10 sm:mb-12">

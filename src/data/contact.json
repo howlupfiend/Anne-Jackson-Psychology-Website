@@ -7,6 +7,10 @@
   ],
   "enquiryTypes": [
     {
+      "value": "Free 15-minute Video Call",
+      "label": "Arrange a Free 15-minute Video Call"
+    },
+    {
       "value": "Initial Consultation",
       "label": "Arrange an Initial Consultation"
     },

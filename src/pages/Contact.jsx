@@ -19,7 +19,7 @@ export default function Contact() {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [phone, setPhone] = useState('');
-  const [inquiryType, setInquiryType] = useState('Initial Consultation');
+  const [inquiryType, setInquiryType] = useState(contactData.enquiryTypes[0].value);
   const [message, setMessage] = useState('');
   const [honeypot, setHoneypot] = useState('');
 
@@ -54,7 +54,7 @@ export default function Contact() {
         setName('');
         setEmail('');
         setPhone('');
-        setInquiryType('Initial Consultation');
+        setInquiryType(contactData.enquiryTypes[0].value);
         setMessage('');
         setHoneypot('');
       } else {

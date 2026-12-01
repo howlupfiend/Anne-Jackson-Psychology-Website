@@ -1,4 +1,10 @@
 {
+  "introCall": {
+    "badge": "Free • 15 Minutes",
+    "title": "Free 15-Minute Introductory Video Call",
+    "description": "I offer a Free 15-minute introductory video call, giving you an opportunity to ask any questions, find out more about my approach and whether you feel comfortable working with me before committing to an initial consultation.",
+    "ctaLabel": "Arrange a Free Call"
+  },
   "pricingSections": [
     {
       "id": "online",

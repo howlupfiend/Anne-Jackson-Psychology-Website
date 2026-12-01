@@ -226,15 +226,18 @@ export const getFaqs = (navigate) => [
     id: 'in-person-therapy',
     category: 'Online & Practical',
     q: 'Do you offer In person / Face to face therapy?',
-    keywords: ['in person', 'face to face', 'face-to-face', 'physical office', 'clinic', 'kent', 'room'],
-    plainText: 'At the moment, I offer online therapy only, which many people find provides a flexible, comfortable and private way to access support. Therapy can be just as effective online, and I aim to create the same warm, safe and collaborative space that you would experience in person. I understand that some people prefer face-to-face appointments, and this is something I may offer in the future. If in-person sessions become available, I will share further information on my website.',
+    keywords: ['in person', 'in-person', 'face to face', 'face-to-face', 'physical office', 'clinic', 'room', 'sevenoaks', 'kent', 'borough green', 'wrotham', 'bat and ball', 'bat & ball', 'positive health therapy centre', 'rightmind', 'parking', 'station', 'bus', 'location', 'locations'],
+    plainText: 'Yes. In addition to online therapy, I now offer in-person CBT at two convenient locations in the Sevenoaks area, with the possibility of expanding to other local areas in the future. I currently offer in-person appointments at The Positive Health Therapy Centre, which is approximately a 5-minute walk from Borough Green & Wrotham Station, a 3-5 minute walk from bus stops, and has free parking available. I also offer appointments at RightMind, which is approximately a 5-minute walk from Bat & Ball Station, a 1-minute walk from a bus stop, with a nearby car park costing £1 per hour. When arranging an in-person appointment, I will provide you with the relevant location and practical information to help you plan your visit.',
     a: (
       <div className="space-y-3">
         <p>
-          At the moment, I offer <strong>online therapy only</strong>, which many people find provides a flexible, comfortable and private way to access support. Therapy can be just as effective online, and I aim to create the same warm, safe and collaborative space that you would experience in person.
+          Yes. In addition to online therapy, I now offer in-person CBT at two convenient locations in the Sevenoaks area, with the possibility of expanding to other local areas in the future.
         </p>
         <p>
-          I understand that some people prefer face-to-face appointments, and this is something I may offer in the future. If in-person sessions become available, I will share further information on my website.
+          I currently offer in-person appointments at <strong>The Positive Health Therapy Centre</strong>, which is approximately a 5-minute walk from Borough Green &amp; Wrotham Station, a 3-5 minute walk from bus stops, and has free parking available. I also offer appointments at <strong>RightMind</strong>, which is approximately a 5-minute walk from Bat &amp; Ball Station, a 1-minute walk from a bus stop, with a nearby car park costing £1 per hour.
+        </p>
+        <p>
+          When arranging an in-person appointment, I will provide you with the relevant location and practical information to help you plan your visit.
         </p>
       </div>
     )
